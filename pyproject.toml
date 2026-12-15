@@ -7,7 +7,7 @@ name = "ai-consulting-firm"
 version = "1.0.0"
 description = "13-seat read-only AI product, UX, IA, SEO/GEO, pricing, and cold-critic audit council with persistent SQLite case file and closed-loop verification"
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "All Rights Reserved" }
 requires-python = ">=3.11"
 dependencies = []
 
