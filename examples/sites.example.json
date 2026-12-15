@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "acme-app",
+    "name": "Acme App",
+    "url": "https://acme-app.example",
+    "is_private": false,
+    "competitors": ["Linear", "Stripe Docs"],
+    "core_buyer": "Self-serve engineering teams buying with a corporate card"
+  },
+  {
+    "slug": "internal-ops",
+    "name": "Internal Ops Console",
+    "url": "https://internal-ops.example",
+    "is_private": true,
+    "competitors": [],
+    "core_buyer": "Authenticated team operators (strictly non-public, zero SEO/indexing)"
+  }
+]
